@@ -61,7 +61,7 @@ jobs:
           persist-credentials: true
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
 
       - name: Build & publish release artifacts
         run: make ci-release

@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
 
       - name: Run static analysis
         run: make static-analysis
@@ -45,7 +45,7 @@ jobs:
         run: git lfs pull
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
 
       - name: Run unit tests
         run: make unit
@@ -67,7 +67,7 @@ jobs:
           persist-credentials: false
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
         with:
           # why have another build cache key? We don't want unit/integration/etc test build caches to replace
           # the snapshot build cache, which includes builds for all OSs and architectures. As long as this key is
@@ -99,7 +99,7 @@ jobs:
           persist-credentials: false
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
 
       - name: Download snapshot build
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 #v8.0.2
@@ -145,7 +145,7 @@ jobs:
         run: git lfs pull
 
       - name: Bootstrap environment
-        uses: anchore/go-make/.github/actions/setup@e98832b8bbb5fc2e357da01c407e45c843bfa366 # v0.9.7
+        uses: anchore/go-make/.github/actions/setup@c04b2aba7d50a15f4e15c7e0ca3a716ace5b8496 # v0.9.8-0.20261218100859-c04b2aba7d50
 
       - name: Download snapshot build
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 #v8.0.2
